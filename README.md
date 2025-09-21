@@ -1,7 +1,11 @@
 # MCX Protocol – AI Context Control Engine
 
 <p align="center">
-  <img src="https://media.githubusercontent.com/media/cline/cline/main/assets/docs/demo.gif" width="100%" />
+  <img src="./assets/docs/logo.png" width="200" alt="MCX Protocol Logo" />
+</p>
+
+<p align="center">
+  <img src="./assets/docs/demo.gif" width="100%" alt="MCX Protocol Demo" />
 </p>
 
 <div align="center">
@@ -9,6 +13,9 @@
 <tbody>
 <td align="center">
 <a href="https://github.com/Priyank911/MCX/releases" target="_blank"><strong>Download Protocol</strong></a>
+</td>
+<td align="center">
+<a href="https://discord.gg/mcx-protocol" target="_blank"><strong>Discord</strong></a>
 </td>
 <td align="center">
 <a href="https://www.reddit.com/r/mcxprotocol/" target="_blank"><strong>r/mcxprotocol</strong></a>
@@ -37,7 +44,7 @@ The MCX Protocol introduces a paradigm shift in AI context management by enablin
 
 ---
 
-<img align="right" width="340" src="https://github.com/user-attachments/assets/3cf21e04-7ce9-4d22-a7b9-ba2c595e88a4">
+<img align="right" width="340" src="./assets/docs/feature.png" alt="MCX Protocol Identity Management">
 
 ### Identity Management Layer
 
@@ -45,11 +52,9 @@ MCX Protocol provides a streamlined identity system that connects users to decen
 
 The protocol handles user validation, session management, and workspace configuration automatically, providing a foundation for enterprise-grade access control and team collaboration.
 
-<!-- Transparent pixel to create line break after floating image -->
+<br clear="right"/>
 
-<img width="2000" height="0" src="https://github.com/user-attachments/assets/ee14e6f7-20b8-4391-9091-8e8e25561929"><br>
-
-<img align="left" width="370" src="https://github.com/user-attachments/assets/81be79a8-1fdb-4028-9129-5fe055e01e76">
+<img align="left" width="370" src="./assets/docs/fetch.png" alt="IPFS Content Mapping">
 
 ### IPFS Content Mapping Engine
 
@@ -57,11 +62,7 @@ The core innovation of MCX Protocol lies in its ability to dynamically map IPFS 
 
 Multi-gateway support ensures reliability, while automatic content validation and caching optimize performance for real-world applications.
 
-<!-- Transparent pixel to create line break after floating image -->
-
-<img width="2000" height="0" src="https://github.com/user-attachments/assets/ee14e6f7-20b8-4391-9091-8e8e25561929"><br>
-
-<img align="right" width="400" src="https://github.com/user-attachments/assets/c5977833-d9b8-491e-90f9-05f9cd38c588">
+<br clear="left"/>
 
 ### AI Context Restriction Framework
 
@@ -69,21 +70,11 @@ MCX Protocol's revolutionary context restriction system transforms AI assistants
 
 This creates new possibilities for compliance-sensitive environments, educational applications, and enterprise scenarios where AI responses must be grounded in specific, approved content sources.
 
-<!-- Transparent pixel to create line break after floating image -->
-
-<img width="2000" height="0" src="https://github.com/user-attachments/assets/ee14e6f7-20b8-4391-9091-8e8e25561929"><br>
-
-<img align="left" width="370" src="https://github.com/user-attachments/assets/bc2e85ba-dfeb-4fe6-9942-7cfc4703cbe5">
-
 ### Firestore Integration Layer
 
 Built on Google Firestore for scalable, real-time data management, MCX Protocol provides enterprise-grade content mapping and access control. The unique code system abstracts complex IPFS CIDs into user-friendly access tokens while maintaining complete auditability.
 
 Security rules, access logging, and team collaboration features make MCX Protocol suitable for organizations requiring strict content governance and compliance tracking.
-
-<!-- Transparent pixel to create line break after floating image -->
-
-<img width="2000" height="0" src="https://github.com/user-attachments/assets/ee14e6f7-20b8-4391-9091-8e8e25561929"><br>
 
 ## Protocol Architecture
 
